@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkdeepcraft_ai_hub_ui=self.webpackChunkdeepcraft_ai_hub_ui||[]).push([[967],{967:(e,t,n)=>{n.r(t),n.d(t,{default:()=>c});var u=n(6540);const c=function(){return(0,u.useEffect)(function(){window.location.href="https://deepcraft-voice-assistant.infineon.com"},[]),null}}}]);
