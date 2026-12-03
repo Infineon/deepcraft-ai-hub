@@ -5,6 +5,7 @@ import DetailsDescription from './DetailsDescription';
 import DetailsLinks from './DetailsLinks';
 import DetailsMetrics from './DetailsMetrics';
 import DetailsOverview from './DetailsOverview';
+import DetailsVideos from './DetailsVideos';
 import DetailsParameter from './DetailsParameter';
 import { useNavigate } from 'react-router-dom';
 import Breadcrumbs from '../Common/BreadCrumbs';
@@ -99,6 +100,7 @@ const ModelDetailsContainerFixed: React.FC<ModelDetailsContainerProps> = ({ mode
           {modelData?.long_description && (
             <DetailsDescription description={modelData?.long_description} />
           )}
+          {modelData?.videos?.length ? <DetailsVideos videos={modelData.videos} /> : null}
           {modelData?.metrics && <DetailsMetrics metrics={modelData?.metrics} />}
           {modelData?.links && <DetailsLinks _title="Important Links" links={modelData?.links} />}
         </div>

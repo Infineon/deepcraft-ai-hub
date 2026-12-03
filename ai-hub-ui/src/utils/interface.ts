@@ -35,7 +35,19 @@ export interface Models {
   brand_url?: string;
   links?: { label: string; url: string; heading: string; 'sub-heading': string }[];
   metrics?: { label: string; value: string | string[]; note: string }[];
+  videos?: ModelVideo[];
   Type: string | string[];
+}
+
+// a video entry of a model (link is normally a YouTube URL)
+export interface ModelVideo {
+  title?: string;
+  description?: string;
+  link: string;
+}
+
+export interface DetailsVideosProps {
+  videos: ModelVideo[];
 }
 
 // interface to define the structure for the props passed to the ModelContent component
