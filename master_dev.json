@@ -1508,8 +1508,8 @@
     "workflow": [
       "ML Development"
     ],
-    "thumbnail_image_id": "wearables.png",
-    "main_image_id": "wearables.png",
+    "thumbnail_image_id": "wearables.webp",
+    "main_image_id": "wearables.webp",
     "brand_image_id": "deepcraft.webp",
     "brand_url": "https://www.infineon.com/design-resources/embedded-software/deepcraft-edge-ai-solutions",
     "links": [
@@ -2154,6 +2154,63 @@
       }
     ]
   },
+  "DEEPCRAFTStudioAcceleratorforMotorFaultDetection": {
+    "title": "DEEPCRAFT™ Studio Accelerator for Motor Fault Detection",
+    "description": "Classify induction-motor faults for industrial equipment from vibration, current, and torque.",
+    "long_description": "Train a model in DEEPCRAFT™ Studio to separate a healthy motor from 11 fault classes, including faults that occur together. The classes cover common industrial faults that are otherwise hard to catch early, such as bearing defects, broken rotor bars, winding shorts, and eccentricity. This project is for industrial applications, such as monitoring pumps, fans, compressors, and conveyors driven by induction motors.",
+    "algorithm": "Classification",
+    "sensors": [
+      "Vibration",
+      "Current",
+      "Torque",
+      "Speed"
+    ],
+    "domain": [
+      "Electrical Signals",
+      "Motion and Vibration"
+    ],
+    "application": [
+      "Smart Manufacturing",
+      "Industrial IoT"
+    ],
+    "use_case": [
+      "Industrial Motor Fault Detection",
+      "Predictive Maintenance",
+      "Anomaly Detection"
+    ],
+    "kit": [
+      "PSOC™ Edge AI Kit",
+      "PSOC™ 6 AI Kit"
+    ],
+    "device": [
+      "PSOC™ Edge",
+      "PSOC™ 6"
+    ],
+    "Type": [
+      "Model Development"
+    ],
+    "workflow": [
+      "ML Development"
+    ],
+    "thumbnail_image_id": "industrial_maintenance.webp",
+    "main_image_id": "industrial_maintenance.webp",
+    "brand_image_id": "deepcraft.webp",
+    "brand_url": "https://www.infineon.com/design-resources/embedded-software/deepcraft-edge-ai-solutions",
+    "links": [
+      {
+        "label": "Download",
+        "url": "https://softwaretools.infineon.com/assets/com.ifx.tb.tool.deepcraftstudio",
+        "heading": "Access Project via DEEPCRAFT™ Studio",
+        "sub-heading": "Download and install DEEPCRAFT™ Studio to fully access this project and start developing your Edge AI product"
+      },
+      {
+        "label": "GitHub",
+        "heading": "Project Repository",
+        "sub-heading": "Get more details about this project",
+        "url": "https://github.com/Infineon/deepcraft-studio-accelerators/tree/main/MotorFaultDetection"
+      }
+    ]
+  },
   "DEEPCRAFTStudioAcceleratorforMotorLoadImbalanceDetection": {
     "title": "DEEPCRAFT™ Studio Accelerator for Motor Load Imbalance Detection",
     "description": "Detect if the load of an electric motor is balanced or not",
@@ -2306,6 +2363,58 @@
         "heading": "Project Repository",
         "sub-heading": "Get more details about this project",
         "url": "https://github.com/Infineon/deepcraft-studio-accelerators/tree/main/PCBDefectsDetection"
+      }
+    ]
+  },
+  "DEEPCRAFTStudioAcceleratorforPrematureHeartbeatDetection": {
+    "title": "DEEPCRAFT™ Studio Accelerator for Premature Heartbeat Detection",
+    "description": "Screen a single-lead ECG beat as normal or premature beat with a CNN binary classifier.",
+    "long_description": "Train a model in DEEPCRAFT™ Studio to screen single-lead ECG beats as normal or premature (PVC, R-on-T PVC, or supraventricular). It uses 140-sample beats from 15 PhysioNet BIDMC heart-failure recordings with automated labels. This is a screening demonstration, not a diagnostic device.",
+    "algorithm": "Classification",
+    "sensors": [
+      "Voltage"
+    ],
+    "domain": [
+      "Electrical Signals"
+    ],
+    "application": [
+      "Healthcare",
+      "Wearables"
+    ],
+    "use_case": [
+      "Premature Heartbeat Detection",
+      "ECG Screening"
+    ],
+    "kit": [
+      "PSOC™ 6 AI Kit",
+      "PSOC™ Edge AI Kit"
+    ],
+    "device": [
+      "PSOC™ 6",
+      "PSOC™ Edge"
+    ],
+    "Type": [
+      "Model Development"
+    ],
+    "workflow": [
+      "ML Development"
+    ],
+    "thumbnail_image_id": "health.webp",
+    "main_image_id": "health.webp",
+    "brand_image_id": "deepcraft.webp",
+    "brand_url": "https://www.infineon.com/design-resources/embedded-software/deepcraft-edge-ai-solutions",
+    "links": [
+      {
+        "label": "Download",
+        "url": "https://softwaretools.infineon.com/assets/com.ifx.tb.tool.deepcraftstudio",
+        "heading": "Access Project via DEEPCRAFT™ Studio",
+        "sub-heading": "Download and install DEEPCRAFT™ Studio to fully access this project and start developing your Edge AI product"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Infineon/deepcraft-studio-accelerators/tree/main/PrematureHeartBeatDetection",
+        "heading": "Project Repository",
+        "sub-heading": "Get more details about this project"
       }
     ]
   },
@@ -2562,6 +2671,56 @@
       }
     ]
   },
+  "DEEPCRAFTStudioAcceleratorforSkinLesionClassification": {
+    "title": "DEEPCRAFT™ Studio Accelerator for Skin Lesion Classification",
+    "description": "Classify a skin image as suspicious, benign, or normal skin.",
+    "long_description": "This project allows you to train a YOLO-based model to group a close-up skin image or video as suspicious (melanoma, basal cell carcinoma, squamous cell carcinoma, and actinic keratosis), benign (nevus and seborrheic keratosis), or normal skin with no lesion. It assists a clinician by putting suspicious images first, before the rest of the list. The camera is aimed at one close-up of skin. The model is suitable for an MCU board such as PSOC™ Edge.",
+    "algorithm": "Image Classification",
+    "sensors": [
+      "Camera"
+    ],
+    "domain": [
+      "Vision"
+    ],
+    "application": [
+      "Healthcare"
+    ],
+    "use_case": [
+      "Image Classification",
+      "Skin Lesion Classification"
+    ],
+    "kit": [
+      "PSOC™ Edge AI Kit",
+      "PSOC™ Edge Eval Kit"
+    ],
+    "device": [
+      "PSOC™ Edge"
+    ],
+    "Type": [
+      "Model Development"
+    ],
+    "workflow": [
+      "ML Development"
+    ],
+    "thumbnail_image_id": "health.webp",
+    "main_image_id": "health.webp",
+    "brand_image_id": "deepcraft.webp",
+    "brand_url": "https://www.infineon.com/design-resources/embedded-software/deepcraft-edge-ai-solutions",
+    "links": [
+      {
+        "label": "Download",
+        "url": "https://softwaretools.infineon.com/assets/com.ifx.tb.tool.deepcraftstudio",
+        "heading": "Access Project via DEEPCRAFT™ Studio",
+        "sub-heading": "Download and install DEEPCRAFT™ Studio to fully access this project and start developing your Edge AI product"
+      },
+      {
+        "label": "GitHub",
+        "heading": "Project Repository",
+        "sub-heading": "Get more details about this project",
+        "url": "https://github.com/Infineon/deepcraft-studio-accelerators/tree/main/SkinLesionClassification"
+      }
+    ]
+  },
   "DEEPCRAFTStudioAcceleratorforSurfaceImageClassification": {
     "title": "DEEPCRAFT™ Studio Accelerator for Surface Image Classification",
     "description": "Project to build a model that classifies road surfaces from images.",
@@ -2712,6 +2871,59 @@
         "url": "https://github.com/Infineon/deepcraft-studio-accelerators/tree/main/TouchDetection",
         "heading": "Project Repository",
         "sub-heading": "Get more details about this project"
+      }
+    ]
+  },
+  "DEEPCRAFTStudioAcceleratorforToyFoodConveyorBeltDetection": {
+    "title": "DEEPCRAFT™ Studio Accelerator for Toy Food Conveyor Belt Detection",
+    "description": "Detect 15 types of toy food and a PSOC™ Edge AI Kit box moving on a conveyor belt.",
+    "long_description": "This project allows you to train a YOLO-based model in DEEPCRAFT™ Studio to detect 15 types of toy food and a PSOC™ Edge AI Kit box moving along a conveyor belt. It demonstrates real-time detection of multiple overlapping objects for industrial automation and smart manufacturing demonstrations.",
+    "algorithm": "Object Detection",
+    "sensors": [
+      "Camera"
+    ],
+    "domain": [
+      "Vision"
+    ],
+    "application": [
+      "Games",
+      "Industrial IoT",
+      "Smart Manufacturing"
+    ],
+    "use_case": [
+      "Object Detection",
+      "Toy Detection",
+      "Conveyor Belt Detection"
+    ],
+    "kit": [
+      "PSOC™ Edge AI Kit",
+      "PSOC™ Edge Eval Kit"
+    ],
+    "device": [
+      "PSOC™ Edge"
+    ],
+    "Type": [
+      "Model Development"
+    ],
+    "workflow": [
+      "ML Development"
+    ],
+    "thumbnail_image_id": "industrial_assembly_line_hmi.webp",
+    "main_image_id": "industrial_assembly_line_hmi.webp",
+    "brand_image_id": "deepcraft.webp",
+    "brand_url": "https://www.infineon.com/design-resources/embedded-software/deepcraft-edge-ai-solutions",
+    "links": [
+      {
+        "label": "Download",
+        "url": "https://softwaretools.infineon.com/assets/com.ifx.tb.tool.deepcraftstudio",
+        "heading": "Access Project via DEEPCRAFT™ Studio",
+        "sub-heading": "Download and install DEEPCRAFT™ Studio to fully access this project and start developing your Edge AI product"
+      },
+      {
+        "label": "GitHub",
+        "heading": "Project Repository",
+        "sub-heading": "Get more details about this project",
+        "url": "https://github.com/Infineon/deepcraft-studio-accelerators/tree/main/ToyFoodConveyorBeltDetection"
       }
     ]
   },
